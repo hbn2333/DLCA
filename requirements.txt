@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+tifffile
+# Optional: vtk
+# Optional: natsort
+# Optional: opencv-python
+# GPU (pick one): cupy-cuda11x or cupy-cuda12x
